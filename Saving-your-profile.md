@@ -27,6 +27,8 @@ WindowerLauncher.exe save -name:Main
 
 Once this is done, you'll have a shortcut on your desktop named **Main - WindowerLauncher**. From now on, double-clicking this shortcut will activate this exact profile and launch Windower. It's as easy as that!
 
+Once you're comfortable here, you can proceed to the [[Creating new profiles]] guide to learn how to setup additional profiles to switch between.
+
 ## Advanced options
 ### Updating an existing profile
 Making changes to an existing profile involves activating it (via the aforementioned shortcut), launching into POL, and then performing whatever tweaks you want there. Once satisfied, you'll run the same command you did earlier to save the profile _except_ with an additional `-force` option.
