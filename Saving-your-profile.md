@@ -29,7 +29,7 @@ Once this is done, you'll have a shortcut on your desktop named **Main - Windowe
 
 ## Advanced options
 ### Updating an existing profile
-Making changes to a profile involve activating it (via the aforementioned shortcut), launching into POL, and performing whatever tweaks you want there. Once satisfied, you'll run the same command you did earlier _except_ with an additional `-force` option.
+Making changes to an existing profile involves activating it (via the aforementioned shortcut), launching into POL, and then performing whatever tweaks you want there. Once satisfied, you'll run the same command you did earlier to save the profile _except_ with an additional `-force` option.
 
 ```
 WindowerLauncher.exe save -name:Main -force
