@@ -17,5 +17,5 @@ Once the ZIP file is extracted, you should see WindowerLauncher.exe and Windower
 <img alt="A proper installation of WindowerLauncher" src="https://github.com/user-attachments/assets/cc01e737-424a-49e0-afc9-cc5a6c7f2c9a" />
 </p>
 
-Ready to proceed? Learn how to [[save your current profile|Saving your profile]] so you can easily switch back to it later.
+Ready to proceed? Be sure to learn about [[saving your current profile|Saving your profile]] before setting up any secondary profiles.
 
