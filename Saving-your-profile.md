@@ -27,7 +27,7 @@ WindowerLauncher.exe save -name:Main
 
 Once this is done, you'll have a shortcut on your desktop named **Main (US) - WindowerLauncher** (you may see a different locale if you're not running the US version). From now on, double-clicking this shortcut will activate this exact profile and launch Windower. It's as easy as that!
 
-> Pro Tip: Profiles are saved into a `profiles` subdirectory under WindowerLauncher. Here, you'll find each profile you've saved, organized by locale. You'll also find an exact copy of the shortcut that was placed on your desktop, which is convenient for anyone running Windower out of DropBox/OneDrive/GoogleDrive/etc from different PC's. This is all about making your profiles 100% portable.
+> Pro Tip: Profiles are saved into a `profiles` subdirectory under WindowerLauncher. Here, you'll find each profile you've saved, organized by locale. You'll also find an exact copy of the shortcut that was placed on your desktop, which is convenient for anyone running Windower out of DropBox/GoogleDrive/OneDrive/etc from different PC's. This is all about making your profiles 100% portable.
 
 Once you're comfortable here, you can proceed to the [[Creating new profiles]] guide to learn how to setup additional profiles to switch between.
 
