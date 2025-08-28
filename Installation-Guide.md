@@ -1,4 +1,6 @@
-To install WindowerLauncher, simply extract the installation ZIP file directly into your Windower4 directory. If you don't know where Windower was installed, you can check the following common locations:
+First of all, grab the latest release from our [GitHub Releases](https://github.com/Kaiconure/WindowerLauncher/releases/) page. Under the release notes, you'll find a versioned ZIP file named something like `WindowerLauncher-x.y.z.zip`. To install WindowerLauncher, just download and extract that ZIP file directly into your Windower4 directory. 
+
+If you don't know where Windower was installed, you can check the following common locations:
 
 - `C:\Program Files (x86)\Windower4`
 - `C:\Windower4`
