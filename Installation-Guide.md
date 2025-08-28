@@ -16,7 +16,7 @@ If none of the above paths work for you and you're still not sure where Windower
 Once the ZIP file is extracted, you should see a `WindowerLauncher` folder in your main Windower4 install path. It will look something like the following:
 
 <p align="center">
-<img alt="A proper installation of WindowerLauncher" src="https://github.com/user-attachments/assets/e58a2803-ab44-4c14-a5c8-39b553ae05b1" />
+<img alt="A proper installation of WindowerLauncher" src="https://github.com/user-attachments/assets/2f304587-8593-49e2-98df-7d364c33495e" />
 </p>
 
 Ready to proceed? Be sure to learn about [[saving your current profile|Saving your profile]] before setting up any secondary profiles.
