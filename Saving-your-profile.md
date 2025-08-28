@@ -5,7 +5,9 @@ WindowerLauncher allows for managing any number of named POL profiles. Saving pr
 2. After setting up new, secondary profiles, so you can switch back to them later.
 3. After making account changes in the PlayOnline application, such as changing which accounts are associated with a given profile.
 
-**Note: #1 is particularly important, as you'll most likely want to be sure you can return to your original setup later. This should be the first thing you do after installing WindowerLauncher for the first time.**
+>**Note** Step #1 is particularly important, as you'll most likely want to be sure you can return to your original setup later. This should be the first thing you do after installing WindowerLauncher for the first time.
+
+>**Warning** It's important that you don't "interleave" profiles when signing in. Due to how POL works (a single `login_w.bin` file), you'll need to get all desired accounts from one profile signed in to PlayOnline before you activate another profile.
 
 ## How to save your profile
 WindowerLauncher is configured via the command line, but I've tried to make it as easy as possible. And once you've got your profiles setup, you'll very rarely need to worry about the command line again.
