@@ -11,7 +11,7 @@ The first step in creating a new profile is to create a new, blank POL login fil
 WindowerLauncher.exe new -launch
 ```
 
-> **Note** Keep the command line window open for now, as we'll need to come back shortly.
+> **Note** Keep the command prompt window open for now, as we'll need to come back shortly.
 
 The `-launch` command is optional, but saves you a manual step. It will cause Windower to launch against your new profile, allowing you to easily set up your new account logins.
 
