@@ -13,10 +13,10 @@ If none of the above paths work for you and you're still not sure where Windower
 2. Left-click on "Properties".
 3. On the "Shortcut" tab (which should be selected by default), go into the "Target" text box. This will contain the full path to your Windower.exe file.
 
-Once the ZIP file is extracted, you should see WindowerLauncher.exe and Windower.exe sitting side-by-side in the same folder. This is how you know you've installed to the right place.
+Once the ZIP file is extracted, you should see WindowerLauncher folder in your main Windower4 install path. You should see something like the following:
 
 <p align="center">
-<img alt="A proper installation of WindowerLauncher" src="https://github.com/user-attachments/assets/cc01e737-424a-49e0-afc9-cc5a6c7f2c9a" />
+<img alt="A proper installation of WindowerLauncher" src="https://github.com/user-attachments/assets/e58a2803-ab44-4c14-a5c8-39b553ae05b1" />
 </p>
 
 Ready to proceed? Be sure to learn about [[saving your current profile|Saving your profile]] before setting up any secondary profiles.
