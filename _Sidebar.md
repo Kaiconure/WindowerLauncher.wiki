@@ -1,6 +1,6 @@
 [[Home]]
 
 **Setup**
-- [[Installation Guide]]
-- [[Saving your profile]]
-- [[Creating new profiles]]
+- Step 1: [[Installation Guide]]
+- Step 2: [[Saving your profile]]
+- Step 3: [[Creating new profiles]]
