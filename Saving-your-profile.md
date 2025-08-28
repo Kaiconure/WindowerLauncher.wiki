@@ -10,7 +10,7 @@ WindowerLauncher allows for managing any number of named POL profiles. Saving pr
 ## How to save your profile
 WindowerLauncher is configured via the command line, but I've tried to make it as easy as possible. And once you've got your profiles setup, you'll very rarely need to worry about the command line again.
 
-For your convenience, you'll find a file in your Windower4 installation folder named `WindowerLauncher Command Prompt.cmd`. Double-clicking this will launch a Windows command prompt that's fully configured for running WindowerLauncher commands.
+For your convenience, you'll find a file in your WindowerLauncher installation folder named `Command Prompt.cmd`. Double-clicking this will launch a Windows command prompt that's fully configured for running WindowerLauncher commands.
 
 WindowerLauncher supports several "modes", and the one we're concerned with here is the `save` mode. In this mode, your _current_ PlayOnline login setup can be saved to a named profile. Profiles can be named whatever you want, so long as they:
 
@@ -25,7 +25,9 @@ To save this profile, just type the following into the command prompt and hit th
 WindowerLauncher.exe save -name:Main
 ```
 
-Once this is done, you'll have a shortcut on your desktop named **Main - WindowerLauncher**. From now on, double-clicking this shortcut will activate this exact profile and launch Windower. It's as easy as that!
+Once this is done, you'll have a shortcut on your desktop named **Main (US) - WindowerLauncher** (you may see a different locale if you're not running the US version). From now on, double-clicking this shortcut will activate this exact profile and launch Windower. It's as easy as that!
+
+> Pro Tip: Profiles are saved into a `profiles` subdirectory under WindowerLauncher. Here, you'll find each profile you've saved, organized by locale. You'll also find an exact copy of the shortcut that was placed on your desktop, which is convenient for anyone running Windower out of DropBox/OneDrive/GoogleDrive/etc from different PC's. This is all about making your profiles 100% portable.
 
 Once you're comfortable here, you can proceed to the [[Creating new profiles]] guide to learn how to setup additional profiles to switch between.
 
@@ -48,4 +50,4 @@ If you have multiple versions installed, you can force WindowerLauncher to use a
 WindowerLauncher.exe save -name:EuroCrew -locale:EU
 ```
 
-Your desktop shortcut (which would be `EuroCrew - WindowerLauncher` in this case) would configure your EU login files before launching Windower.
+Your desktop shortcut (which would be `EuroCrew (EU) - WindowerLauncher` in this case) would configure your EU login files before launching Windower.
