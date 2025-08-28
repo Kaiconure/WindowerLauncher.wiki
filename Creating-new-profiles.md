@@ -3,7 +3,7 @@
 >**Warning** It's important that you don't "interleave" profiles when signing in. Due to how POL works (a single `login_w.bin` file), you'll need to get all desired accounts from one profile signed in to PlayOnline before you activate another profile.
 
 ## How to create your secondary profiles
-At this point, you are already familiar with the WindowerLauncher command line tool. In case you need a refresher, recall that you'll find a file in your WindowerLauncher installation folder named `Command Prompt.cmd`. Double-clicking this will launch a Windows command prompt that's fully configured for running WindowerLauncher commands.
+At this point, you are already familiar with the WindowerLauncher command line tool. In case you need a refresher, recall that you just need to double-click `WindowerLauncher.exe` to get the appropriate prompt.
 
 The first step in creating a new profile is to create a new, blank POL login file. To do so, run the following command:
 
