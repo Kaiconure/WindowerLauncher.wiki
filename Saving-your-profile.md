@@ -12,7 +12,7 @@ WindowerLauncher allows for managing any number of named POL profiles. Saving pr
 ## How to save your profile
 WindowerLauncher is configured via the command line, but I've tried to make it as easy as possible. And once you've got your profiles setup, you'll very rarely need to worry about the command line again.
 
-For your convenience, you'll find a file in your WindowerLauncher installation folder named `Command Prompt.cmd`. Double-clicking this will launch a Windows command prompt that's fully configured for running WindowerLauncher commands.
+To get a WindowerLauncher command prompt, just double-click WindowerLauncher.exe. For anyone familiar with prior versions of the tool, the old `Command Prompt.cmd` file is no longer used and will be cleaned up the next time you make any changes.
 
 WindowerLauncher supports several "modes", and the one we're concerned with here is the `save` mode. In this mode, your _current_ PlayOnline login setup can be saved to a named profile. Profiles can be named whatever you want, so long as they:
 
@@ -26,8 +26,6 @@ To save this profile, just type the following into the command prompt and hit th
 ```
 WindowerLauncher.exe save -name:Main
 ```
-
-> **Warning** If you get a permissions error (UnauthorizedAccessException or something similar), you may need to run the command prompt as administrator. This will typically only happen if you have Windower installed into Program Files and have strict security settings enabled. To do so, right-click on `Command Prompt.cmd` (instead of double-clicking) and click on *Run as administrator*.
 
 Once this is done, you'll have a shortcut on your desktop named **Main (US) - WindowerLauncher** (you may see a different locale if you're not running the US version). From now on, double-clicking this shortcut will activate this exact profile and launch Windower. It's as easy as that!
 
