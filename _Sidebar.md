@@ -1,3 +1,5 @@
+[[Home]]
+
 **Setup**
 - [[Installation Guide]]
 - [[Saving your profile]]
