@@ -11,10 +11,7 @@ The first step in creating a new profile is to create a new, blank POL login fil
 WindowerLauncher.exe new -launch
 ```
 
-> **Warning** If you get a permissions error (UnauthorizedAccessException or something similar), you may need to run the command prompt as administrator. This will typically only happen if you have Windower installed into Program Files and have strict security settings enabled. To do so, right-click on `Command Prompt.cmd` (instead of double-clicking) and click on *Run as administrator*.
-
-
-*Note: Keep the command line window open for now, as we'll need to come back shortly.*
+> **Note** Keep the command line window open for now, as we'll need to come back shortly.
 
 The `-launch` command is optional, but saves you a manual step. It will cause Windower to launch against your new profile, allowing you to easily set up your new account logins.
 
