@@ -9,11 +9,14 @@ The first step in creating a new profile is to create a new, blank POL login fil
 WindowerLauncher.exe new -launch
 ```
 
+> **Warning** If you get a permissions error (UnauthorizedAccessException or something similar), you may need to run the command prompt as administrator. This will typically only happen if you have Windower installed into Program Files and have strict security settings enabled. To do so, right-click on `Command Prompt.cmd` (instead of double-clicking) and click on *Run as administrator*.
+
+
 *Note: Keep the command line window open for now, as we'll need to come back shortly.*
 
 The `-launch` command is optional, but saves you a manual step. It will cause Windower to launch against your new profile, allowing you to easily set up your new account logins.
 
-> Pro Tip: If you **do not** want to auto-launch Windower, you can manually run POL via any normal means. However, **do NOT use a WindowerLauncher profile shortcut as this will activate another profile which is not what you want.** Windower.exe itself is fine, as is the "Play" button in your Steam library.
+> **Pro Tip** If you **do not** want to auto-launch Windower, you can manually run POL via any normal means. However, **do NOT use a WindowerLauncher profile shortcut as this will activate another profile which is not what you want.** Windower.exe itself is fine, as is the "Play" button in your Steam library.
 
 Once in POL, you should see the "First-time experience". Just click on through, and setup the accounts you want to use with this profile. Once satisfied, it might be a good idea to exit POL (though this may not be necessary).
 
