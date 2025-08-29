@@ -1,4 +1,4 @@
-> **Note** This guide assumes that you've already run through the [[Installation Guide]]. It is concise, direct walkthrough of the steps to setup profiles for the six accounts required to fill out a full multiboxing party.
+> **Note** This guide assumes that you've already run through the [[Installation Guide]]. It is a concise, direct walkthrough of the steps to setup profiles for the six accounts required to fill out a full multiboxing party.
 
 > **Note, Part Deux** This guide assumes that your PlayOnline environment is currently configured with your four "main" accounts.
 
