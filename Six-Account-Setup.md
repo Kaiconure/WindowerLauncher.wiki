@@ -9,7 +9,7 @@
 WindowerLauncher save -name:Main
 ```
 > *If this command succeeded, you may proceed to step #3 below. Otherwise, scroll down to the troubleshooting section.*
-3. Now, we will need to create a new, blank profile. To do so, run the following command.
+3. Now, we will need to create a new, blank profile. To do so, run the following command:
 ```
 WindowerLauncher new -launch
 ```
