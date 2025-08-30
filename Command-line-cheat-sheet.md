@@ -61,7 +61,9 @@ WindowerLauncher.exe activate -name:ProfileEpsilon -leave:5
 ----
 ## Mode: new
 ### Description
-Creates and activates a fresh, new PlayOnline profile. This will be an empty, unnamed profile that can be used to set up a new set of accounts to sign in as. Once configured, it should most certainly be followed by a `save` command.
+Creates and activates a fresh, new PlayOnline profile. This will be an empty, unnamed profile that can be used to set up a new set of accounts to sign in as. 
+
+> **Important** Once configured, you should most certainly run a `save` command on your new profile to avoid losing it the next time you switch profiles.
 
 ### Arguments
 - `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
