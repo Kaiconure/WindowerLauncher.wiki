@@ -8,9 +8,3 @@ WindowerLauncher *always* backs up your `login_w.bin` before replacing it. The l
 - `C:\Program Files (x86)\Steam\steamapps\common\FFXINA\SquareEnix\PlayOnlineViewer\usr\all\.wlbackups`
 
 You can manually restore from these backups if necessary. You may also consider creating your own *original* backup somewhere safe, just in case you decide to go all the way back at some point.
-
-## Setup Guide
-
-1. [[Installation Guide]]
-1. [[Saving your profile]]
-1. [[Creating new profiles]]
