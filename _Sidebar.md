@@ -2,6 +2,7 @@
 
 **Quick Start Guides**
 - [[Walk-through: Six-account setup|Six Account Setup]]
+- [[Command line cheat sheet]]
 
 **Setup Guide**
 - Step 1: [[Installation Guide]]
