@@ -26,3 +26,5 @@ WindowerLauncher.exe save -name:Secondary
 ```
 
 At this point, you'll have a desktop shortcut named `Secondary (US) - WindowerLauncher` (the locale may vary) which can be used to activate this profile and launch Windower. Take a look at the [[Saving your profile]] page for more details on the `save` command, as well as information about advanced options.
+
+> **Important** If you make any changes to a profile, you will need to save it again (with the `-force` option) for those changes to stick. This goes for anything from changing the profile's name, to accepting the PlayOnline terms of service. Forgetting to save after making changes will cause those changes to be lost the next time you start up.
