@@ -26,7 +26,7 @@ WindowerLauncher save -name:Secondary
 > *You may see JP or EU instead of US. That's fine, it just means you're using a different PlayOnline locale.*
 8. From this point forward, all you need to do is double-click the appropriate profile shortcut and PlayOnline will be configured properly. It's important to call out that you should log in to *all* relevant accounts in a given profile before switching profiles and proceeding. Sign in to all four Main accounts, then switch to Secondary and sign in to those two.
 
-> **Important** If you make any changes to a profile, you will need to save it (with the `-force` option, of course) for those changes to stick. This goes for anything from changing the profile's name, to accepting the PlayOnline terms of service. Forgetting to save after making changes will cause those changes to be lost the next time you start up.
+> **Important** If you make any changes to a profile, you will need to save it again (with the `-force` option, of course) for those changes to stick. This goes for anything from changing the profile's name, to accepting the PlayOnline terms of service. Forgetting to save after making changes will cause those changes to be lost the next time you start up.
 
 You're done! Feel free to close the command prompt. Happy gaming!
 
