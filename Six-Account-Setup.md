@@ -8,7 +8,7 @@
 ```bash
 WindowerLauncher save -name:Main
 ```
-> *If this command succeeded, you may proceed to step #3 below. Otherwise, scroll down to the troubleshooting section.*
+> *If this command was successful, proceed to step #3 below. Otherwise, scroll down to the troubleshooting section.*
 3. Now, we will need to create a new, blank profile. To do so, run the following command:
 ```
 WindowerLauncher new -launch
@@ -19,12 +19,14 @@ WindowerLauncher new -launch
 ```bash
 WindowerLauncher save -name:Secondary
 ```
-> *If this command succeeded, you may proceed to step #7 below. Otherwise, scroll down to the troubleshooting section.*
+> *If this command was successful, proceed to step #7 below. Otherwise, scroll down to the troubleshooting section.*
 7. Your profiles are now fully set up! You should see two shortcuts on your desktop:
     - *Main (US) - WindowerLauncher* 
     - *Secondary (US) - WindowerLauncher*
 > *You may see JP or EU instead of US. That's fine, it just means you're using a different PlayOnline locale.*
 8. From this point forward, all you need to do is double-click the appropriate profile shortcut and PlayOnline will be configured properly. It's important to call out that you should log in to *all* relevant accounts in a given profile before switching profiles and proceeding. Sign in to all four Main accounts, then switch to Secondary and sign in to those two.
+
+> **Important** If you make any changes to a profile, you will need to save it (with `WindowerLauncher save -name:<<name>> -force`) for those changes to stick. This goes for anything from changing the profile's name, to accepting the PlayOnline terms of service. Forgetting to save after making changes will cause those changes to be lost the next time you start up.
 
 You're done! Feel free to close the command prompt. Happy gaming!
 
