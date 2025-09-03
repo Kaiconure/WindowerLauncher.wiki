@@ -22,7 +22,7 @@ Here are some samples of properly formatted arguments:
 Save your **current** PlayOnline login data into a specific named profile.
 
 ### Arguments
-- `name` - **required** Sets the name you want to save this profile as.
+- `-name` - **required** Sets the name you want to save this profile as.
 - `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
 - `-force` - **optional** Allows you to overwrite an existing profile with the same name. By default, WindowerLauncher will *not* overwrite profiles without your direct permission.
 
