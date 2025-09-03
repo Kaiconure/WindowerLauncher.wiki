@@ -8,7 +8,8 @@
 ```bash
 wl save -name:Main -count:4
 ```
-> *If this command was successful, proceed to step #3 below. Otherwise, scroll down to the troubleshooting section.*
+> **Note** The `-count:4` argument is optional, and it just tells WindowerLauncher to run four Windower instances instead of just one.
+
 3. Now, we will need to create a new, blank profile. To do so, run the following command:
 ```
 wl new -launch
@@ -19,7 +20,8 @@ wl new -launch
 ```bash
 wl save -name:Secondary -count:2
 ```
-> *If this command was successful, proceed to step #7 below. Otherwise, scroll down to the troubleshooting section.*
+> **Note** The `-count:2` argument is optional, and it just tells WindowerLauncher to run two Windower instances instead of just one.
+
 7. Your profiles are now fully set up! You should see two shortcuts on your desktop:
     - *Main (US) - WindowerLauncher* 
     - *Secondary (US) - WindowerLauncher*
@@ -41,8 +43,8 @@ You may see something like this when trying to save a profile:
 Like the message says, you can't save over an existing profile unless you use the `-force` option. Whatever save command you were running just needs to have `-force` added at the end. For example
 
 ```bash
-WindowerLauncher save -name:Main -force
-WindowerLauncher save -name:Secondary -force
+WindowerLauncher save -name:Main -force -count:4
+WindowerLauncher save -name:Secondary -force -count:2
 ```
 
 Just be sure you're using the right profile before you overwrite it.
