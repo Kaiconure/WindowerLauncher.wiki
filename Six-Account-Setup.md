@@ -8,7 +8,7 @@
 ```bash
 wl save -name:Main -count:4
 ```
-> **Note** The `-count:4` argument is optional, and it just tells WindowerLauncher to run four Windower instances instead of just one.
+> **Note** The `-count:4` argument is optional, and it just tells WindowerLauncher to run four Windower instances instead of just one. Feel free to leave this part out if you want to launch it 4x manually.
 
 3. Now, we will need to create a new, blank profile. To do so, run the following command:
 ```
@@ -20,7 +20,7 @@ wl new -launch
 ```bash
 wl save -name:Secondary -count:2
 ```
-> **Note** The `-count:2` argument is optional, and it just tells WindowerLauncher to run two Windower instances instead of just one.
+> **Note** The `-count:2` argument is optional, and it just tells WindowerLauncher to run two Windower instances instead of just one. Feel free to leave this part out if you want to launch it 4x manually.
 
 7. Your profiles are now fully set up! You should see two shortcuts on your desktop:
     - *Main (US) - WindowerLauncher* 
