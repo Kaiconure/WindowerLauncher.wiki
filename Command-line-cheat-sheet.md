@@ -4,8 +4,10 @@ Double-clicking on `WindowerLauncher.exe` will launch the tool in command line m
 All commands must be entered in the following format:
 
 ```bash
-WindowerLauncher.exe <mode> [<argument-list>]
+wl <mode> [<argument-list>]
 ```
+
+> **Note** As of WindowerLauncher 1.0.5, the `wl` shorthand alias can be used instead of fully typing out `WindowerLauncher.exe` in the command line. Either option works, but I've updated the documentation to use the more concise format.
 
 Each mode and its available arguments are listed below. Arguments are specified as `-<argument-name>`. Arguments with a value will be specified as `-<argument-name>:<argument-value>`. If an argument value contains whitespace characters, you'd use `-<argument-name>:"<argument-value>"` (not the double-quotes around the value).
 
@@ -25,10 +27,11 @@ Save your **current** PlayOnline login data into a specific named profile.
 - `-name` - **required** Sets the name you want to save this profile as.
 - `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
 - `-force` - **optional** Allows you to overwrite an existing profile with the same name. By default, WindowerLauncher will *not* overwrite profiles without your direct permission.
+- `-count` - **optional** Specifies a number between 1 and 4 (inclusive) that controls the number of Windower instances to launch when this profile shortcut is run. Defaults to 1 if not specified.
 
 ### Sample
 ```bash
-WindowerLauncher.exe save -name:ProfileEpsilon -force
+wl save -name:ProfileEpsilon -force -count:4
 ```
 
 ----
@@ -42,10 +45,11 @@ Note that WindowerLauncher is smart enough to detect when your `login_w.bin` fil
 - `-name` - **required** The name of the profile to activate.
 - `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
 - `-leave` - **optional** Specifies the maximum number of backup files you want to leave around after your previous profile is backed up. If not specified, WindowerLauncher uses a default value of 10. This prevents you from having an ever-growing number of backups while still preserving some level of rollback opportunity for you if things get crazy.
+- `-count` - **optional** Specifies a number between 1 and 4 (inclusive) that controls the number of Windower instances to launch. Defaults to 1 if not specified.
 
 ### Sample
 ```bash
-WindowerLauncher.exe run -name:ProfileEpsilon -leave:3
+wl run -name:ProfileEpsilon -leave:3
 ```
 
 ----
@@ -55,7 +59,20 @@ This is the exact same thing as `run` above, except it does **not** launch Windo
 
 ### Sample
 ```bash
-WindowerLauncher.exe activate -name:ProfileEpsilon -leave:5
+wl activate -name:ProfileEpsilon -leave:5
+```
+
+----
+## Mode: id
+### Description
+Examines your currently active PlayOnline `login_w.bin` file, and tries to match it up against your profiles. Effectively, this is a way to identify which profile is currently active.
+
+### Arguments
+- `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
+
+### Sample
+```bash
+wl id
 ```
 
 ----
@@ -71,5 +88,5 @@ Creates and activates a fresh, new PlayOnline profile. This will be an empty, un
 
 ### Sample
 ```bash
-WindowerLauncher.exe new -launch
+wl new -launch
 ```
