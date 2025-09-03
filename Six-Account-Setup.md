@@ -6,18 +6,18 @@
 1. Open your WindowerLauncher folder in Windows Explorer, and double-click `WindowerLauncher.exe`. This will open the command prompt required to configure your profiles. Accept the elevated "User Account Control" prompt, and do not close this window until you have completed the walkthrough.
 2. We need to save your current profile so that we can switch back to it later. To do so, run the following command:
 ```bash
-WindowerLauncher save -name:Main
+wl save -name:Main -count:4
 ```
 > *If this command was successful, proceed to step #3 below. Otherwise, scroll down to the troubleshooting section.*
 3. Now, we will need to create a new, blank profile. To do so, run the following command:
 ```
-WindowerLauncher new -launch
+wl new -launch
 ```
 4. You should see a new Windower window. Load it like normal, until you enter PlayOnline. At this point, you should be presented with the "First Run Experience" which will look like you have no accounts setup. Don't worry, this is exactly what we want.
 5. Set up your remaining two accounts in your new PlayOnline instance, then exit the PlayOnline application.
 6. Go back to your command prompt, and run the following command:
 ```bash
-WindowerLauncher save -name:Secondary
+wl save -name:Secondary -count:2
 ```
 > *If this command was successful, proceed to step #7 below. Otherwise, scroll down to the troubleshooting section.*
 7. Your profiles are now fully set up! You should see two shortcuts on your desktop:
