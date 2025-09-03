@@ -39,7 +39,7 @@ Activates (installs the appropriate `login_w.bin` file for) a profile and launch
 Note that WindowerLauncher is smart enough to detect when your `login_w.bin` file exactly matches the one you're about to activate, and it will _not_ try to overwrite in that case. There's no need for file and backup churn when the data you need is already present.
 
 ### Arguments
-- `name` - **required** The name of the profile to activate.
+- `-name` - **required** The name of the profile to activate.
 - `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
 - `-leave` - **optional** Specifies the maximum number of backup files you want to leave around after your previous profile is backed up. If not specified, WindowerLauncher uses a default value of 10. This prevents you from having an ever-growing number of backups while still preserving some level of rollback opportunity for you if things get crazy.
 
