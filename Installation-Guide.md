@@ -1,4 +1,4 @@
-First of all, grab the latest release from our [GitHub Releases](https://github.com/Kaiconure/WindowerLauncher/releases/) page. Under the release notes, you'll find a versioned ZIP file named something like `WindowerLauncher-x.y.z.zip`. To install WindowerLauncher, just download and extract that ZIP file directly into your Windower4 directory. 
+First of all, grab the latest release from our [GitHub Releases](https://github.com/Kaiconure/WindowerLauncher/releases/) page. Under the release notes, you'll find a versioned ZIP file named something like `WindowerLauncher-x.y.z.zip`. To install WindowerLauncher, just download and extract that ZIP file **directly into your Windower4 directory**. 
 
 > Do _not_ extract WindowerLauncher into a versioned folder. You need `Windower/WindowerLauncher/WindowerLauncher.exe` (or `Windower4/WindowerLauncher/WindowerLauncher.exe`, etc). If you see `Windower/WindowerLauncher-x.y.z/WindowerLauncher/WindowerLauncher.exe` instead, profiles will be saved but Windower will *not* be launched.
 
