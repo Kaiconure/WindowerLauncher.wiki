@@ -30,7 +30,7 @@ wl sysinfo
 
 On my computer, the output looks like this:
 
-<img alt="Sample system info output" src="https://github.com/user-attachments/assets/fc01beb2-1bda-4e81-b0c6-24ae3b2d34e3" />
+<img alt="Sample system info output." src="https://github.com/user-attachments/assets/fc01beb2-1bda-4e81-b0c6-24ae3b2d34e3" />
 
 For me, each core is split into two virtual cores. What I've found is that assigning each instance to the two virtual cores on a physical core leads to the best performance. I've also found that skipping over the first physical core (0 and 1) works best.
 
@@ -42,8 +42,33 @@ wl run -name:Main -core:2 -ncore:2
 
 Upon doing so, you'd see output similar to the following:
 
-<img alt="Running a single instance on cores 2 and 3" src="https://github.com/user-attachments/assets/01a30558-ba06-44f2-b4cc-7f9e7296bff2" />
+<img alt="Running a single instance on cores 2 and 3." src="https://github.com/user-attachments/assets/01a30558-ba06-44f2-b4cc-7f9e7296bff2" />
 
+You can still use the `-count:<count>` argument to launch multiple instances at once. If you do so, WindowerLauncher will automatically assign each instance to the next core(s) available on your system.
 
+```bash
+wl run -name:Main -core:2 -ncore:2 -count:4
+```
 
+In this case, the output would look like this:
+
+<img alt="Running four instances, each on two distinct cores." src="https://github.com/user-attachments/assets/1b400632-ba60-4a07-8af3-ea50dacbd4c7" />
+
+These settings can be applied to your `save` commands as well. Doing so will update your shortcuts to automatically launch with your configured affinity assignments.
+
+## Working with secondary profiles
+To properly use core affinity with your secondary profile, let's just look at the output from the main profile above. The last assigned core was 9, so let's start with 10:
+
+```bash
+wl run -name:Main -core:10 -ncore:2 -count:2
+```
+
+The only difference here is `-core:10` so we pick up from where Main left off. We've also set `-count:2` since we've previously assigned our last two alts to Secondary.
+
+## Conclusion
+Note that processor affinity is an advanced topic, and depending on your hardware and other variables you may see either significant improvements or none at all.
+
+There's also a chance that this could increase the instability of your system. If that happens, don't worry -- just exit out of the game and launch without any `-core` or `-ncore` arguments and things will go back to normal
+
+Power users can also update affinities on the fly using the Windows Task Manager application, but that is beyond the scope of this article.
 
