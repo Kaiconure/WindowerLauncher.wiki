@@ -60,10 +60,14 @@ These settings can be applied to your `save` commands as well. Doing so will upd
 To properly use core affinity with your secondary profile, let's just look at the output from the main profile above. The last assigned core was 9, so let's start with 10:
 
 ```bash
-wl run -name:Main -core:10 -ncore:2 -count:2
+wl run -name:Secondary -core:10 -ncore:2 -count:2
 ```
 
-The only difference here is `-core:10` so we pick up from where Main left off. We've also set `-count:2` since we've previously assigned our last two alts to Secondary.
+The only relevant differences here are `-core:10` (so we pick up from where Main left off) and `-count:2` (we just want our last two toons loaded up).
+
+<img alt="Launching our secondary profile." src="https://github.com/user-attachments/assets/89d61afb-5fb2-4fc0-8ec4-fbf02f49e850" />
+
+That's all there is to it!
 
 ## Conclusion
 Note that processor affinity is an advanced topic, and depending on your hardware and other variables you may see either significant improvements or none at all.
