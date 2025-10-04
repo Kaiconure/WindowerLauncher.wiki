@@ -1,4 +1,22 @@
 ## Introduction
-WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for pol.exe processes that are already running.
+WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for pol.exe processes that are already running, thus giving you a way to experiment with affinity assignments without shutting down and relaunching the game.
 
 Refer to the relevant section of the [Command line cheat sheet](https://github.com/Kaiconure/WindowerLauncher/wiki/Command-line-cheat-sheet#mode-affinitize) wiki for specific usage instructions.
+
+On my system with 12 physical cores and 24 virtual cores (sometimes referred to as "threads" in marketing documentation), I assign each toon exclusive access to both virtual cores within a single physical core. I also start with core #2, and leave #0-1 to the OS.
+
+The command I'd run looks like this:
+
+```bash
+wl affinitize -core:2 -ncore:2
+```
+
+The output would look something like the following if you had 6 instances of FFXI up and running:
+
+<p>&nbsp;
+
+<img alt="Core affinity assignment at runtime." src="https://github.com/user-attachments/assets/025a9649-6f68-409d-a429-b691beae008f" />
+
+<p>&nbsp;
+
+Ultimately, it would _probably_ make sense to have this done as described in [[Processor Affinity for Multiboxers]] rather than doing this manually every time. I can't say this with certainty, but I believe that having the affinity assigned _before_ launching into FFXI is probably less error prone.
