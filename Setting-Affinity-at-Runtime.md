@@ -3,6 +3,7 @@ WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.
 
 Refer to the relevant section of the [Command line cheat sheet](https://github.com/Kaiconure/WindowerLauncher/wiki/Command-line-cheat-sheet#mode-affinitize) wiki for specific usage instructions.
 
+## Sample Scenario
 On my system with 12 physical cores and 24 virtual cores (sometimes referred to as "threads" in marketing documentation), I assign each toon exclusive access to both virtual cores within a single physical core. I also start with core #2, and leave #0-1 to the OS.
 
 The command I'd run looks like this:
@@ -21,7 +22,7 @@ The `-core:2` argument says to start at core #2, as we described above. The `-nc
 
 This command is likely what anyone with six toons and 14+ virtual cores would want to consider using as a baseline.
 
-### Important Note
+## Important Note
 Long-term, it would _probably_ make sense to have this done as described in [[Processor Affinity for Multiboxers]] rather than doing it manually every time. I can't say with certainty, but I believe that having the affinity assigned _before_ launching into FFXI is probably less error prone.
 
 <p>&nbsp;</p>
