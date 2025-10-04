@@ -11,3 +11,4 @@
 
 **Advanced Settings**
 - [[Processor Affinity for Multiboxers]]
+- [[Setting Affinity at Runtime]]
