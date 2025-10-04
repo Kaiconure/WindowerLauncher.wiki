@@ -1,5 +1,7 @@
+> **Note** Once you've got your settings tuned in, you can take a look at [[Processor Affinity for Multiboxers]]. That's the original documentation page, and it shows how to set up your profiles to always run with the affinities you prefer.
+
 ## Introduction
-WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for `pol.exe` processes that are already running, thus giving you a way to experiment with affinity assignments without shutting down and relaunching the game.
+WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for `pol.exe` processes that are already running, thus giving you a way to experiment with affinity assignments without shutting down and relaunching the game. These settings are _not_ persisted, and would have to be run again the next time you launch the game. Refer to [[Processor Affinity for Multiboxers]] for setting up persistent settings that will automatically be re-applied when launching your profiles.
 
 Refer to the relevant section of the [Command line cheat sheet](https://github.com/Kaiconure/WindowerLauncher/wiki/Command-line-cheat-sheet#mode-affinitize) wiki for specific usage instructions.
 
