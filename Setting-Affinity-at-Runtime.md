@@ -11,9 +11,9 @@ The command I'd run looks like this:
 wl affinitize -core:2 -ncore:2
 ```
 
-The output would look something like the following if you had 6 instances of FFXI up and running:
+The `-core:2` argument says to start at core #2, as we described above. The `-ncore:2` says that each instance should have two cores assigned. The output would look something like the following if you had 6 instances of FFXI up and running, which is exactly what we wanted.
 
-<p>&nbsp;
+<p>&nbsp;</p>
 
 <img alt="Core affinity assignment at runtime." src="https://github.com/user-attachments/assets/025a9649-6f68-409d-a429-b691beae008f" />
 
