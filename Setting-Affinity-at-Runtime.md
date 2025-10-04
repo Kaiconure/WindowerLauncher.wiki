@@ -1,7 +1,13 @@
 ## Introduction
-WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for pol.exe processes that are already running, thus giving you a way to experiment with affinity assignments without shutting down and relaunching the game.
+WindowerLauncher introduced _runtime processor affinity controls_ in the v1.0.6.1 release. This allows you to set affinities for `pol.exe` processes that are already running, thus giving you a way to experiment with affinity assignments without shutting down and relaunching the game.
 
 Refer to the relevant section of the [Command line cheat sheet](https://github.com/Kaiconure/WindowerLauncher/wiki/Command-line-cheat-sheet#mode-affinitize) wiki for specific usage instructions.
+
+I want to restate an important callout from the original [[Processor Affinity for Multiboxers]] documentation:
+
+> With just one or two instances, it's possible you'd actually see a decrease in performance by removing Windows' ability to pick the right core for you at any given time.
+
+Processor affinity is intended to help alleviate performance issues experienced by multiboxers, as it gives each game instance its own dedicated set of processors to run on.
 
 ## Sample Scenario
 On my system with 12 physical cores and 24 virtual cores (sometimes referred to as "threads" in marketing documentation), I assign each toon exclusive access to both virtual cores within a single physical core. I also start with core #2, and leave #0-1 to the OS.
