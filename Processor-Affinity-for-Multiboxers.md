@@ -1,3 +1,5 @@
+> **Note** If you've already got FFXI up and running, you can take a look at [[Setting Affinity at Runtime]]. That page will show you how to play around with settings before committing to the persistent configurations outlined in this document below.
+
 ## Introduction
 WindowerLauncher introduced _processor affinity controls_ in the v1.0.6 release. These settings allow you to bind your Windower, PlayOnline, and FFXI instances to _specific_ CPU cores rather than allowing Windows to dynamically control that at runtime. 
 
