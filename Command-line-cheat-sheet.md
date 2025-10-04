@@ -90,3 +90,19 @@ Creates and activates a fresh, new PlayOnline profile. This will be an empty, un
 ```bash
 wl new -launch
 ```
+
+----
+## Mode: affinitize
+### Description
+Assigns processor affinities to already-running instances of pol.exe.
+
+### Arguments
+- `-core:<base-core>` - Sets the first core that will be used for affinity assignment. Cores are numbered 0 to one less than your total virtual core count. On a 24-core system, the numbering would start at 0 and end at 23.
+- `-ncore:<count>` - **optional** When specified, this is the number of adjacent cores that each affinity assignment will include. Will default to 1 if no value is provided.
+- `-force` - **optional** By default, the affinitize command will _not_ update affinities for processes that already have an explicitly assigned affinity. Specifying this option tells WindowerLauncher to do it anyway.
+- `-readonly` or `-ro` - **optional** When specified, affinities will _not_ actually be assigned and you can just view what it would do if run again. Note that if new pol.exe instances are started, or existing ones exit, differences will certainly occur when run again.
+
+### Sample
+```bash
+wl affinitize -core:2 -ncore:2
+```
