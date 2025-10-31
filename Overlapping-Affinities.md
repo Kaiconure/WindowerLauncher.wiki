@@ -4,17 +4,17 @@ WindowerLauncher v1.0.7.0 introduced the concept of overlapping processor affini
 Be sure you've read through the [[Processor Affinity for Multiboxers]] wiki if you want some context on how overlapping extends the base affinity configuration.
 
 ## Quick Start
-If you don't want to understand how it works or how to tweak it, here's the recommendation for anyone running six toons on a system with at least 16 virtual cores:
+If you don't want to understand how it works or how to tweak it, here's the recommendation for anyone running six toons on a system with at least 16 virtual cores. Follow the [[Processor Affinity for Multiboxers]] instructions, but use the following settings instead.
 
 ### Main set of four toons
-Use four cores per toon, with two overlapping cores assigned.
+For your main profile:
 ```
-wl cm -count:4 -core:2 -ncore:4 -overlap:2
+wl run -name:Main -count:4 -core:2 -ncore:4 -overlap:2
 ```
 ### Secondary set of two toons
-Use four cores per toon, with two overlapping cores assigned, starting where your main four left off.
+For your secondary profile:
 ```
-wl cm -count:2 -core:10 -ncore:4 -overlap:2 -verbose 
+wl run -name:Secondary -count:2 -core:10 -ncore:4 -overlap:2 -verbose 
 ```
 # How it works
 You're already familiar with the `-core:<number>` and `-ncore:<count>` options. As a refresh, `-core` allows you to set the first core that will be assigned to a toon and `-ncore` sets the _number_ of cores that will be assigned to each toon.
