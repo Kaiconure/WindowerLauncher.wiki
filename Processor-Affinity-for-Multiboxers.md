@@ -19,6 +19,9 @@ As for the benefits, here's a non-exhaustive list:
 - Modern CPU's are better about this than they used to be, but when scheduling a process between cores there will be an inherent hit from moving certain types of memory objects around (mainly back to the L1 and L2 cache we spoke about above).
 
 ## How to use it
+
+> **Important** I highly recommend you use the new [[Overlapping Affinities]] option. Windows can sometimes get itself tied in knots when a CPU-heavy process restricts itself to a single physical core. By using overlapping affinity assignment, each toon can share some of its cores with the two toons immediately adjacent to it. This is essentially a controlled sharing of resources between your toons, and leads to a much more stable environment.
+
 WindowerLauncher gives you two new command line arguments to play with:
 
 - `-core:<number>` - Set the core you want to assign to this instance. Cores are numbered 0 to one less than the number of virtual cores on your system. So an 8 core system could use cores 0 through 7.
