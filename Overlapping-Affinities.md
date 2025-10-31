@@ -3,7 +3,7 @@ WindowerLauncher v1.0.7.0 introduced the concept of overlapping processor affini
 
 Be sure you've read through the [[Processor Affinity for Multiboxers]] wiki if you want some context on how overlapping extends the base affinity configuration.
 
-## Quick and dirty
+## Quick Start
 If you don't want to understand how it works or how to tweak it, here's the recommendation for anyone running six toons on a system with at least 16 virtual cores:
 
 ### Main set of four toons
