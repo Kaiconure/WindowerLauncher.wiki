@@ -23,6 +23,7 @@ WindowerLauncher gives you two new command line arguments to play with:
 
 - `-core:<number>` - Set the core you want to assign to this instance. Cores are numbered 0 to one less than the number of virtual cores on your system. So an 8 core system could use cores 0 through 7.
 - `-ncore:<count>` - Set the number of cores you want to assign to this instance.
+- `-overlap:<count>` - Newly introduced with v1.0.7.0. Sets the number of cores that should be shared from one toon to the next. This is provided to improve stability, and to allow for _controlled_ sharing of processors between toons. Refer to [[Overlapping Affinities]] once you're familiar with affinities in general for information on how to make use of this feature.
 
 You can run the following command to easily show the number of physical and logical cores available on your system:
 
