@@ -10,6 +10,7 @@
 - Step 3: [[Creating new profiles]]
 
 **Advanced Settings**
+- [[Enabling Large Address Awareness]]
 - [[Processor Affinity for Multiboxers]]
 - [[Overlapping Affinities]]
 - [[Setting Affinity at Runtime]]
