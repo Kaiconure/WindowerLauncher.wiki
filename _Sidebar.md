@@ -11,4 +11,5 @@
 
 **Advanced Settings**
 - [[Processor Affinity for Multiboxers]]
+- [[Overlapping Affinities]]
 - [[Setting Affinity at Runtime]]
