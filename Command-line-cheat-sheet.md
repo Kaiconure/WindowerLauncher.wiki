@@ -37,6 +37,22 @@ Save your **current** PlayOnline login data into a specific named profile.
 wl save -name:ProfileEpsilon -force -count:4
 ```
 
+---
+
+## Mode: savebin, sb
+### Description
+Save your **current** PlayOnline login bin file to a named profile, without updating the underlying profile configuration. This is similar to `save`, but allows you to simply sync changes from POL into the profile while leaving everything else alone. Think of password changes or profile name updates done within PlayOnline.
+
+### Arguments
+- `-name` - **required** Sets the name you want to save this profile as.
+- `-locale` - **optional** Sets the PlayOnline locale you'd like to use, based on the version(s) you have installed. If not specified, it will use the first locale it finds on your system ordered as `US`, `JP`, and then `EU`.
+- `-force` - **optional** Allows you to overwrite an existing profile with the same name. By default, WindowerLauncher will *not* overwrite profiles without your direct permission.
+
+### Sample
+```bash
+wl savebin -name:Main
+```
+
 ----
 ## Mode: run
 ### Description
@@ -98,7 +114,7 @@ wl new -launch
 ```
 
 ----
-## Mode: sysinfo
+## Mode: sysinfo, si
 ### Description
 Show basic system info for later reference. Currently, this command will display the total number of physical and virtual cores on your system.
 
